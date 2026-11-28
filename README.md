@@ -89,7 +89,7 @@ const rion = {
 
 <br/>
 
-**💬 I'm always open to interesting conversations, new projects, and collaboration!**
+**💬 I'm always open to interesting conversations, new projects, and collaboration! **
 
 </div>
 
